@@ -1,0 +1,55 @@
+# Starting Up
+1. Run Eclipse. If necessary, switch to the workspace for MMINT.
+1. Right-click on any MMINT project (e.g. the first one, edu.toronto.cs.se.mavo)
+1. Select Debug As > Eclipse Application. If this option is not available, try another project.
+
+Once these steps are completed, MMINT will launch as a new instance of Eclipse. By default, the workspace for MMINT is named "runtime-EclipseApplication" and is located under the same parent directory as the original workspace.
+
+# Configuring MMINT
+The following configuration options are available in MMINT and can be enabled or disabled by opening up the MMINT menu in the menu bar and selecting or deselecting them.
+
+* **Show icons on links**
+* **Show labels on ModelRel links**
+* **Show labels on ModelRel endpoints**
+* **Show labels on Operator endpoints**
+* **Trace Operator execution**
+* **Open editors when Operators create Models**
+* **Delete Models from file system**
+* **Enable Runtime Typing** (Under Polymorphism sub-menu)
+* **Enable Multiple Dispatch** (Under Polymorphism sub-menu)
+
+# Creating a New Project
+1. Select File > New > Project > Sirius > Modeling Project
+1. Give the project a name (e.g. HelloWorld) and choose a location for the project if desired.
+
+# Creating a Megamodel
+1. Right-click on a project (e.g. HelloWorld).
+1. Select New > Other, and search for the Instance MID.
+1. Give the MID an appropriate name (e.g. HelloMegamodel).
+
+# Working with Megamodels
+To create a new model inside a MID:
+1. Select “New Model” on the palette and click on the MID.
+1. Search for the desired model and editor (e.g. ClassDiagram representation).
+1. Follow the instructions specific to the selected model and editor. E.g. for Sirius:
+    1. Give the model an appropriate name (e.g. HelloClassDiagram).
+    1. Choose the root of the meta-model (e.g. Class Diagram) as the model object.
+
+To create a reference to a model in a different MID:
+1. Right-click the MID and select “Create Shortcut…”
+1. Search for and select the model to reference to.
+
+To create a new n-ary model relation inside a MID:
+1. Select “New Nary Rel” on the palette and click on the MID.
+1. Choose “ModelRel” as the model relationship type, and give it a name.
+1. Select “Connect Model”.
+1. Click on the model relation and drag to (one of) the model or model references to be related.
+1. Repeat until all appropriate models are connected by the model relation.
+1. Double-click the model relation to open its editor.
+1. Open the “Outline” view in Eclipse.
+1. Look for and drag onto the yellow boxes all model elements to be related together.
+1. Connect a pair of model elements together by clicking on “New Binary Mapping” and dragging from one model element to the other.
+
+To operate on a collection of models inside a MID:
+1. Using Ctrl-Click, select all models and relations to be operated on (in the correct order).
+1. Right-click on the selection and select the operator under MMINT > Run Operator.
