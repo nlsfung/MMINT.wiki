@@ -1,0 +1,55 @@
+# Software Requirements
+Below is a list of the prerequisites for running MMINT. Optional software are indicated as such with an explanation of the circumstances under which they are required or recommended. Details of installing Eclipse are provided in the [following section](#installing-eclipse).
+
+* Java 10 JDK 
+* Git (Optional. For keeping MMINT up-to-date.)
+* Eclipse Modeling Tools, Photon Release w/ the following additional components:
+    * Acceleo
+    * ATL SDK (Required for class diagrams)
+    * m2e - Maven Integration for Eclipse (Optional. For build automation.)
+    * Papyrus for UML
+    * Sirius Properties Views - Specifier Support (Optional. For using Sirius.)
+    * Sirius Specifier Environment
+    * Tycho Project Configurators (Optional. For build automation.)
+
+# Installing Eclipse
+The following instructions assumes that Eclipse is to be installed from scratch. If a version of Eclipse Photon already exists, then the instructions may need to be modified accordingly depending on which additional components are missing.
+
+1. Download installer for Eclipse Photon (http://www.eclipse.org/photon/)
+1. Execute installer and choose to install Eclipse Modeling Tools.
+1. Open Eclipse. For now, any directory can serve as the workspace.
+1. Ensure that Eclipse is using the Java 10.
+    1. Select Window > Preferences > Java > Installed JREs at the menu bar.
+    1. Make sure Java 10 is listed and seleted. If not, then do so.
+1. Install the additional components in Eclipse.
+    1. Select Help > Install New Software
+    1. Choose to work with “Photon - <http://download.eclipse.org/releases/photon>”
+    1. Search for, select and install the components listed [above](#software-requirements) except Tycho Project Configurators (which is located in a different repository).
+    1. Do not restart Eclipse. Instead repeat steps a-c again but:
+        1. Add and use the following respository: http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.8.1/N/0.8.1.201704211436/
+        1. Select and install Tycho Project Configurators
+    1. Close or restart Eclipse to complete the installation process.
+
+# Setting Up MMINT
+The following instructions assume familiarity with the use of [Git](https://git-scm.com/) for version control.
+
+1. Go to a directory to contain the source files for MMINT (e.g. ~/Documents).
+1. Clone one of the following Git repositories for MMINT
+    * https://github.com/adisandro/MMINT.git is the official repository
+    * https://github.com/nlsfung/MMINT.git contains the most recent updates
+1. Check out the “develop” branch of MMINT
+1. Open Eclipse. Optionally, set the cloned MMINT directory to be the workspace.
+    1. Select File > Workspace > Other... and look for the MMINT directory
+1. Open the Java perspective.
+    1. Select Window > Perspective in the menu bar, and look for Java
+1. Import the projects for MMINT into Eclipse.
+    1. Select File > Import, then General > Existing Projects into Workspace
+    1. Choose the cloned MMINT directory as the root directory.
+    1. Under “Options”, check “Search for nested projects”.
+    1. Select all projects starting with “edu.toronto.cs.se” to import, except: <sup>[A](#install-note-01)</sup>
+        * edu.toronto.cs.se.modelepedia.z3.operator
+        * edu.toronto.cs.se.modelepedia.classdiagram_mavo.operator
+        * edu.toronto.cs.se.modelepedia.icse14
+
+---
+<a name="install-note-01">A</a>: After refreshing, there should be a total of 10 errors, all which relate to “Plugin execution not covered by lifecycle configuration…”.
