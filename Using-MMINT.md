@@ -9,8 +9,8 @@ Once these steps are completed, MMINT will launch as a new instance of Eclipse. 
 The following configuration options are available in MMINT and can be enabled or disabled by opening up the MMINT menu in the menu bar and selecting or deselecting them.
 
 * **Show icons on links** *Effects to be documented.*
-* **Show labels on ModelRel links** Enables labels on newly-created binary links in a model relationship (see [ModelRel Editor](#usingthemodelreleditor))
-* **Show labels on ModelRel endpoints** Enables labels on the endpoints of newly-created n-ary relationships in a MID (see [MID Editor](#usingthemideditor)) or in a ModelRel (see [ModelRel Editor](#usingthemodelreleditor))
+* **Show labels on ModelRel links** Enables labels on newly-created binary links in a model relationship (see [ModelRel Editor](#using-the-modelrel-editor))
+* **Show labels on ModelRel endpoints** Enables labels on the endpoints of newly-created n-ary relationships in a MID (see [MID Editor](#using-the-mid-editor)) or in a ModelRel (see [ModelRel Editor](#using-the-modelrel-editor))
 * **Show labels on Operator endpoints** *Effects to be documented*
 * **Trace Operator execution** Keeps track of any operators used to create models in the MID. This must be enabled to use workflow operators. 
 * **Open editors when Operators create Models** *Effects to be documented*
