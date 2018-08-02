@@ -25,7 +25,9 @@ The following configuration options are available in MMINT and can be enabled or
 # Creating a Megamodel
 1. Right-click on a project (e.g. HelloWorld).
 1. Select New > Other, and search for the Instance MID.
-1. Give the MID an appropriate name (e.g. HelloMegamodel).
+1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
+1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. HelloMegamodel.mid).<sup>[B](#usage-note-02)</sup> Click "Finish" to create new, empty megamodel.
+
 
 # Using the MID Editor
 To create a new model inside a MID:
@@ -59,3 +61,7 @@ To operate on a collection of models inside a MID:
 
 # Using the Workflow Editor
 *To be completed*
+
+---
+<a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
+<a name="usage-note-01">B</a>: The MID domain model is the actual instance of a megamodel, which is built on top of the [Eclipse Modeling Framework (GMF)](http://www.eclipse.org/modeling/emf). 
