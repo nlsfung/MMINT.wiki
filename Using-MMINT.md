@@ -8,15 +8,15 @@ Once these steps are completed, MMINT will launch as a new instance of Eclipse. 
 # Configuring MMINT
 The following configuration options are available in MMINT and can be enabled or disabled by opening up the MMINT menu in the menu bar and selecting or deselecting them.
 
-* **Show icons on links**
-* **Show labels on ModelRel links**
-* **Show labels on ModelRel endpoints**
-* **Show labels on Operator endpoints**
-* **Trace Operator execution**
-* **Open editors when Operators create Models**
-* **Delete Models from file system**
-* **Enable Runtime Typing** (Under Polymorphism sub-menu)
-* **Enable Multiple Dispatch** (Under Polymorphism sub-menu)
+* **Show icons on links** *Effects to be documented.*
+* **Show labels on ModelRel links** Enables labels on newly-created binary links in a model relationship (see [ModelRel Editor](#usingthemodelreleditor))
+* **Show labels on ModelRel endpoints** Enables labels on the endpoints of newly-created n-ary relationships in a MID (see [MID Editor](#usingthemideditor)) or in a ModelRel (see [ModelRel Editor](#usingthemodelreleditor))
+* **Show labels on Operator endpoints** *Effects to be documented*
+* **Trace Operator execution** Keeps track of any operators used to create models in the MID. This must be enabled to use workflow operators. 
+* **Open editors when Operators create Models** *Effects to be documented*
+* **Delete Models from file system** Enables automatic deletion of models from the file system whenever they are deleted from a megamodel. Since this deletion is irreversible, it is recommendeded that this option be disabled.
+* **Enable Runtime Typing** (Under Polymorphism sub-menu) *Effects to be documented*
+* **Enable Multiple Dispatch** (Under Polymorphism sub-menu) *Effects to be documented*
 
 # Creating a New Project
 1. Select File > New > Project > Sirius > Modeling Project
@@ -27,7 +27,7 @@ The following configuration options are available in MMINT and can be enabled or
 1. Select New > Other, and search for the Instance MID.
 1. Give the MID an appropriate name (e.g. HelloMegamodel).
 
-# Working with Megamodels
+# Using the MID Editor
 To create a new model inside a MID:
 1. Select “New Model” on the palette and click on the MID.
 1. Search for the desired model and editor (e.g. ClassDiagram representation).
@@ -53,3 +53,9 @@ To create a new n-ary model relation inside a MID:
 To operate on a collection of models inside a MID:
 1. Using Ctrl-Click, select all models and relations to be operated on (in the correct order).
 1. Right-click on the selection and select the operator under MMINT > Run Operator.
+
+# Using the ModelRel Editor
+*To be completed*
+
+# Using the Workflow Editor
+*To be completed*
