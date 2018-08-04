@@ -31,7 +31,7 @@ The following configuration options are available in MMINT and can be enabled or
 
 # Using the MID Editor
 To create a new model inside a MID:
-1. Select “New Model” on the palette and click on the MID.
+1. Select “New Model” on the palette and click on an empty space in the MID.
 1. Search for the desired model and editor (e.g. ClassDiagram representation).
 1. Follow the instructions specific to the selected model and editor. E.g. for Sirius:
     1. Give the model an appropriate name (e.g. HelloClassDiagram).
@@ -46,22 +46,38 @@ To create a new n-ary model relation inside a MID:
 1. Choose “ModelRel” as the model relationship type, and give it a name.
 1. Select “Connect Model”.
 1. Click on the model relation and drag to (one of) the model or model references to be related.
-1. Repeat until all appropriate models are connected by the model relation.
-1. Double-click the model relation to open its editor.
-1. Open the “Outline” view in Eclipse.
-1. Look for and drag onto the yellow boxes all model elements to be related together.
-1. Connect a pair of model elements together by clicking on “New Binary Mapping” and dragging from one model element to the other.
+1. Repeat until all appropriate models and references are connected by the model relation.
+1. Use the [ModelRel editor](#using-the-modelrel-editor) to edit which specific model elements are related.
 
 To operate on a collection of models inside a MID:
 1. Using Ctrl-Click, select all models and relations to be operated on (in the correct order).
 1. Right-click on the selection and select the operator under MMINT > Run Operator.
 
 # Using the ModelRel Editor
-*To be completed*
+The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together.
+
+1. Double-click on a model relation to open the editor.
+1. Open the “Outline” view in Eclipse if not open already.
+    1. Select on the menu bar Window > Show View > Other...
+    1. Look for and select the Outline view.
+1. Add model elements to the relation.
+    1. Find each one in the Outline view.
+    1. Drag each one onto the appropriate yellow box.
+1. Connect the model elements together as appropriate.
+    *  For a binary mapping:
+        1. Select "New Binary Mapping" in the palette.
+        1. Drag from one model element to the other. <sup>[C](#usage-note-03)</sup>
+    * For an n-ary mapping:
+        1. Select "New Nary Mapping" in the palette and click on an empty space.
+        1. Give the mapping an appropriate name.
+        1. Select "Conect Model Element" in the palette.
+        1. Drag from the mapping to the appropriate model element.
+        1. Repeat the previous two steps as appropriate.
 
 # Using the Workflow Editor
 *To be completed*
 
 ---
 <a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
-<a name="usage-note-01">B</a>: The MID domain model is the actual instance of a megamodel, which is built on top of the [Eclipse Modeling Framework (GMF)](http://www.eclipse.org/modeling/emf). 
+<a name="usage-note-02">B</a>: The MID domain model is the actual instance of a megamodel, which is built on top of the [Eclipse Modeling Framework (EMF)](http://www.eclipse.org/modeling/emf). 
+<a name="usage-note-03">C</a>: Binary mappings are directional in MMINT.
