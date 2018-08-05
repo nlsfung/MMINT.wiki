@@ -28,7 +28,6 @@ The following configuration options are available in MMINT and can be enabled or
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
 1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. HelloMegamodel.mid).<sup>[B](#usage-note-02)</sup> Click "Finish" to create new, empty megamodel.
 
-
 # Using the MID Editor
 To create a new model inside a MID:
 1. Select “New Model” on the palette and click on an empty space in the MID.
@@ -50,8 +49,8 @@ To create a new n-ary model relation inside a MID:
 1. Use the [ModelRel editor](#using-the-modelrel-editor) to edit which specific model elements are related.
 
 To operate on a collection of models inside a MID:
-1. Using Ctrl-Click, select all models and relations to be operated on (in the correct order).
-1. Right-click on the selection and select the operator under MMINT > Run Operator.
+1. Select all models and relations to be operated on (using Ctrl-Click). <sup>[C](#usage-note-03)</sup>
+1. Right-click and select the desired operator under MMINT > Run Operator. For higher-order operators, further operators must be selected as input.
 
 # Using the ModelRel Editor
 The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together.
@@ -66,7 +65,7 @@ The ModelRel editor shows which model elements are related to each other in a mo
 1. Connect the model elements together as appropriate.
     *  For a binary mapping:
         1. Select "New Binary Mapping" in the palette.
-        1. Drag from one model element to the other. <sup>[C](#usage-note-03)</sup>
+        1. Drag from one model element to the other. <sup>[D](#usage-note-04)</sup>
     * For an n-ary mapping:
         1. Select "New Nary Mapping" in the palette and click on an empty space.
         1. Give the mapping an appropriate name.
@@ -79,5 +78,9 @@ The ModelRel editor shows which model elements are related to each other in a mo
 
 ---
 <a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
+
 <a name="usage-note-02">B</a>: The MID domain model is the actual instance of a megamodel, which is built on top of the [Eclipse Modeling Framework (EMF)](http://www.eclipse.org/modeling/emf). 
-<a name="usage-note-03">C</a>: Binary mappings are directional in MMINT.
+
+<a name="usage-note-03">C</a>: The order in which the models and relations are sselected must be the same as the order specified for the operator.
+
+<a name="usage-note-04">C</a>: Binary mappings are directional in MMINT.
