@@ -18,6 +18,9 @@ The following configuration options are available in MMINT and can be enabled or
 * **Enable Runtime Typing** (Under Polymorphism sub-menu) *Effects to be documented*
 * **Enable Multiple Dispatch** (Under Polymorphism sub-menu) *Effects to be documented*
 
+# Inspecting the Type MID
+The Type MID shows all the model types, relation types and operators that have been incorporated into and can be used in MMINT. To inspect it, select MMINT > Open Type MID from the menu bar.
+
 # Creating a New Project
 1. Select File > New > Project > Sirius > Modeling Project
 1. Give the project a name (e.g. HelloWorld) and choose a location for the project if desired.
@@ -27,6 +30,7 @@ The following configuration options are available in MMINT and can be enabled or
 1. Select New > Other, and search for the Instance MID.
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
 1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. HelloMegamodel.mid).<sup>[B](#usage-note-02)</sup> Click "Finish" to create new, empty megamodel.
+1. Use the [MID Editor](#using-the-mid-editor) to populate the megamodel.
 
 # Using the MID Editor
 To create a new model inside a MID:
@@ -73,14 +77,32 @@ The ModelRel editor shows which model elements are related to each other in a mo
         1. Drag from the mapping to the appropriate model element.
         1. Repeat the previous two steps as appropriate.
 
+# Creating a Workflow
+1. Right-click on a project (e.g. HelloWorld).
+1. Select New > Other, and search for the Workflow MID.
+1. Choose the appropriate parent directory and file name for the MID diagram (e.g. sayHello.middiag). Click "Next" to continue. 
+1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. sayHello.mid). Click "Finish" to create new, empty workflow.
+1. Use the [Workflow Editor](#using-the-workflow-editor) to populate the workflow.
+
 # Using the Workflow Editor
-*To be completed*
+Workflows are visualised in the same manner as megamodels, but the models in workflows capture the types of the inputs and outputs and do not correspond to specific model instances. To create a new workflow:
+
+1. Add a new input model to the workflow.
+    1. Click on "New Model" on the palette and then on an empty area of the workflow.
+    1. Select the desired model type.
+1. Repeat the first step until all input models are added. The order the input models are added to the workflow determines the order in which the models must be selected to be operated on.
+1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow. The leaf models form the outputs of the workflow.
+1. Register the workflow in the Type MID for it to be usable.
+    1. Open the [Type MID](#inspecting-the-type-mid).
+    1. Click on "New Operator Type" in the palette and select an empty spot in the Type MID.
+    1. Look for and select the workflow to add to the MID.
 
 ---
 <a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
 
 <a name="usage-note-02">B</a>: The MID domain model is the actual instance of a megamodel, which is built on top of the [Eclipse Modeling Framework (EMF)](http://www.eclipse.org/modeling/emf). 
 
-<a name="usage-note-03">C</a>: The order in which the models and relations are sselected must be the same as the order specified for the operator.
+<a name="usage-note-03">C</a>: The order in which the models and relations are selected must be the same as the order specified for the operator.
 
-<a name="usage-note-04">C</a>: Binary mappings are directional in MMINT.
+<a name="usage-note-04">D</a>: Binary mappings are directional in MMINT.
+
