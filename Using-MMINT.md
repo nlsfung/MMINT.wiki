@@ -1,3 +1,15 @@
+# Contents
+* [Starting Up](#starting-up)
+* [Configuring MMINT](#configuring-mmint)
+* [Inspecting the Type MID](#inspecting-the-type-mid)
+* [Creating a New Project](#creating-a-new-project)
+* [Creating a Megamodel](#creating-a-megamodel)
+* [Using the MID Editor](#using-the-mid-editor)
+* [Using the ModelRel Editor](#using-the-modelrel-editor)
+* [Creating a Workflow](#creating-a-workflow)
+* [Using the Workflow Editor](#using-the-workflow-editor)
+* [Registering New Workflows](#registering-new-workflows)
+
 # Starting Up
 1. Run Eclipse. If necessary, switch to the workspace for MMINT.
 1. Right-click on any MMINT project (e.g. the first one, edu.toronto.cs.se.mavo)
