@@ -36,7 +36,15 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 * The megamodel containing the four megamodels above
 
 # Performing the Assessment
-*To be completed.*
+1. Open the megamodel containing the four megamodels.
+1. Use Ctrl-Click to select, in order:
+    * The system megamodel
+    * The megamodel of system elements to be modified
+    * The megamodel of system elements to be deleted
+    * The megamodel for the safety case
+1. Right-click the selection.
+1. Select MMINT > Run Operator > [workflow] SafetyCaseImpact…
+1. Double-click the output (powerSD_annotated) to open the annotated safety case.
 
 ---
 <a name="usage-note-01">A</a>: MMINT-A only supports binary relations that are created as n-ary relations with two connections.
