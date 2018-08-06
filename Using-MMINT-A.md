@@ -10,7 +10,10 @@ The metamodel and slicers are automatically incorporated into MMINT, and thus do
 1. Download the MMINTA directory into MMINT's runtime Eclipse directory.
 1. [Start up MMINT](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#starting-up).
 1. Import the MMINTA project.
-1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#registering-new-workflows) the workflows SliceStep_MMINTA.mid, Slice_MMINT.mid and SafetyCaseImpact.mid.
+1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#registering-new-workflows) the workflows:
+    * SliceStep_MMINTA.mid
+    * Slice_MMINTA.mid
+    * SafetyCaseImpact.mid.
 
 # Preparing the Assessment
 *To be completed.*
