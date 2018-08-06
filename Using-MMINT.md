@@ -92,10 +92,13 @@ Workflows are visualised in the same manner as megamodels, but the models in wor
     1. Select the desired model type.
 1. Repeat the first step until all input models are added. The order the input models are added to the workflow determines the order in which the models must be selected to be operated on.
 1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow. The leaf models form the outputs of the workflow.
-1. Register the workflow in the Type MID for it to be usable.
-    1. Open the [Type MID](#inspecting-the-type-mid).
-    1. Click on "New Operator Type" in the palette and select an empty spot in the Type MID.
-    1. Look for and select the workflow to add to the MID.
+
+# Registering New Workflows
+Before they can be used like other operators, newly created workflows must be registered in MMINT by following the instructions below:
+1. Open the [Type MID](#inspecting-the-type-mid).
+1. Click on "New Operator Type" in the palette and select an empty spot in the Type MID.
+1. Look for and select the workflow to add to the MID.
+1. Change the name of the workflow if desired.
 
 ---
 <a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
