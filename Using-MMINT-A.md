@@ -59,5 +59,29 @@ The following instructions describe how these tables can be created:
     * “new SafetyCaseStatistics” creates a table summarising the number of different annotations.
     * “new SafetyCaseImpactTrace” creates a table listing the annotations and their source.
 
+# Sample Projects
+https://github.com/nlsfung/MMINT_Examples/tree/assure18 contains some sample projects for executing the safety case change impact assessment workflow. These projects, and their main models and megamodels, are as follows:
+
+* PowerSlidingDoor (PSD)
+    * **powerSD.classdiagram** The class diagram for the PSD system
+    * **powerSD.safetycase** The safety case for the PSD system
+    * **powerSD.sequencediagram** The sequence diagram for the PSD system
+    * **PowerSDMega.mid(diag)** The PSD system megamodel
+    * **PowerSDSafety.mid(diag)** The PSD safety case megamodel
+    * **powerSDWorkspace.mid(diag)** The megamodel for running the workflow
+    * **SliceDeleted.mid(diag)** The megamodel of deletions
+    * **SliceModified.mid(diag)** The megamodel of modifications
+
+* LaneManagementSystem (LMS)
+    * **lms_cd.classdiagram** The LMS class diagram
+    * **lms_cia.mid(diag)** The megamodel for running the workflow
+    * **lms_deleted.mid(diag)** The megamodel of deletions
+    * **lms_mega.mid(diag)** The LMS megamodel
+    * **lms_modified.mid(diag)** The megamodel of modifications
+    * **lms_safety.mid(diag)** The LMS safety case megamodel
+    * **lms_sc.safetycase** The LMS safety case
+    * ***.sequencediagram** The sequence diagrams for four different LMS sub-systems
+    * ***.statemachine** The state machines for four different LMS sub-systems
+
 ---
 <a name="usage-note-01">A</a>: MMINT-A only supports binary relations that are created as n-ary relations with two connections.
