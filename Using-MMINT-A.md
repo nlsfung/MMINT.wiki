@@ -16,7 +16,27 @@ The metamodel and slicers are automatically incorporated into MMINT, and thus do
     * SafetyCaseImpact.mid.
 
 # Preparing the Assessment
-*To be completed.*
+To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid), the following inputs are required:
+* The system models, which can be one of the following:
+    * Class Diagram
+    * Sequence Diagram
+    * State Machine
+* The system safety case
+* The system megamodel, which comprises:
+    * The system models
+    * 2-ary relations between pairs of models <sup>[A](#usage-note-01)</sup>
+* The megamodel of system elements to be modified, created by [using the MID editor](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#using-the-mid-editor) to:
+    1. Create references to the system models to be modified.
+    1. Add a unary relation to each model to specify the model elements to be modified.
+* The megamodel of system elements to be deleted, created by following the instructions above.
+* The megamodel for the safety case containing:
+    * The safety case
+    * A reference to each system model
+    * A 2-ary relation connecting each system model with the safety case
+* The megamodel containing the four megamodels above
 
 # Performing the Assessment
 *To be completed.*
+
+---
+<a name="usage-note-01">A</a>: MMINT-A only supports binary relations that are created as n-ary relations with two connections.
