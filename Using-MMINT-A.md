@@ -44,7 +44,20 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
     * The megamodel for the safety case
 1. Right-click the selection.
 1. Select MMINT > Run Operator > [workflow] SafetyCaseImpact…
-1. Double-click the output (powerSD_annotated) to open the annotated safety case.
+1. Double-click the output to open the annotated safety case.
+
+# Analysing the Results
+Apart from the standard graphical view of safety cases, MMINT-A can also generate tables summarising:
+* The amount of impact the given change has on the safety case. 
+* The source of each annotation on the safety case.
+
+The following instructions describe how these tables can be created:
+1. Go to the Model Explorer in Eclipse, and expand the annotated safety case.
+1. Right-click on “Safety Case”.
+1. Select the appropriate representation to create in “New Representation”.
+    * “new SafetyCaseRepresentation” creates another graphical view of the safety case.
+    * “new SafetyCaseStatistics” creates a table summarising the number of different annotations.
+    * “new SafetyCaseImpactTrace” creates a table listing the annotations and their source.
 
 ---
 <a name="usage-note-01">A</a>: MMINT-A only supports binary relations that are created as n-ary relations with two connections.
