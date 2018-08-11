@@ -11,7 +11,7 @@ The \*.edit project need not be modified for MMINT, but to register the metamode
 1. Select the "Dependencies" tab
 1. Add "edu.toronto.cs.se.mmint" as a dependency (required plug-in)
 1. (Optional) Select the plugin and remove the version number from its properties
-1. Select the Extensions Tab
+1. Select the "Extensions" tab
 1. Add "edu.toronto.cs.se.mmint.models" as an extension 
 1. Select the added extension and expand it two levels down. (e.g. edu.toronto.cs.se.mmint.models > (modelType) > edu.toronto.cs.se.modelepedia.classdiagram.type1) 
 1. Select the result (edu.toronto.cs.se.modelepedia.classdiagram.type1) to inspect its extension element details.
@@ -19,16 +19,36 @@ The \*.edit project need not be modified for MMINT, but to register the metamode
 1. Set the URI to be the same as that of the metamodel, which can be found by:
     1. Expand the extension "org.eclipse.emf.ecore.generated\_package"
     1. Select the result (e.g. ClassDiagramPackage).
-    1. Inspect the extension element details for its URI.
+    1. Inspect its extension element details for its URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
+
+To register the \*.editor project with MMINT:
+1. Open the plugin.xml file for the project.
+1. Select the "Dependencies" tab
+1. Add "edu.toronto.cs.se.mmint" as a dependency (required plug-in)
+1. (Optional) Select the plugin and remove the version number from its properties
+1. Select the "Extensions" tab
+1. Add "edu.toronto.cs.se.mmint.editors" as an extension 
+1. Select the added extension and expand it one level down. (e.g. edu.toronto.cs.se.mmint.editors > edu.toronto.cs.se.modelepedia.classdiagram.editor.editorType1 (editorType))
+1. Select the result (edu.toronto.cs.se.modelepedia.classdiagram.editor.editorType1) to inspect the extension element detials of the editor type. 
+1. Set the modelTypeUri to be the same as the metamodel URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
+1. Set the id to be the same as the editor ID, which can be found by:
+    1. Expand the extension "org.eclipse.ui.editors".
+    1. Select the result (e.g. ClassDiagram Model Editor)
+    1. Inspect its extension element details for its id (e.g. edu.toronto.cs.se.modelepedia.classdiagram.presentation.ClassDiagramEditorID)
+1. Set the wizardId to be the same as the wizard ID of the editor, which can be found by:
+    1. Expand the extension "org.eclipse.ui.newWizards".
+    1. Select the second result (e.g. ClassDiagram Model (wizard))
+    1. Inspect its extension element details for its id (e.g. edu.toronto.cs.se.modelepedia.classdiagram.presentation.ClassDiagramModelWizardID)
+1. Expand the added extension ("edu.toronto.cs.se.mmint.editors") one further level down. (e.g. to edu.toronto.cs.se.modelepedia.classdiagram.editor.type1)
+1. Select the result to inpect the extension element details of the editor.
+1. Give the editor an arbitrary name (e.g. ClassDiagram tree)
+1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Tree\_ClassDiagram)
 
 # Adding a New Model Editor
 *To be completed.*
 
 # Adding a New Operator
 *To be completed.*
-
-# Using the Type MID
-*To be completed*
 
 ---
 <a name="usage-note-01">A</a>: A tutorial on using EMF can be found [vogella.com](http://www.vogella.com/tutorials/EclipseEMF/article.html). However, note that it is not up-to-date as the visual editor for creating EMF models are now based on Sirius instead of GMF. 
