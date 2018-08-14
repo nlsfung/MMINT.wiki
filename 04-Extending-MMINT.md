@@ -17,7 +17,7 @@ The \*.edit project need not be modified for MMINT, but to register the metamode
 1. Select the result (edu.toronto.cs.se.modelepedia.classdiagram.type1) to inspect its extension element details.
 1. Change the name of the model type as appropriate (e.g. ClassDiagram).
 1. Set the URI to be the same as that of the metamodel, which can be found by:
-    1. Expand the extension "org.eclipse.emf.ecore.generated\_package"
+    1. Expand the extension "org.eclipse.emf.ecore.generated_package"
     1. Select the result (e.g. ClassDiagramPackage).
     1. Inspect its extension element details for its URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
 
@@ -42,7 +42,7 @@ To register the \*.editor project with MMINT:
 1. Expand the added extension ("edu.toronto.cs.se.mmint.editors") one further level down. (e.g. to edu.toronto.cs.se.modelepedia.classdiagram.editor.type1)
 1. Select the result to inpect the extension element details of the editor.
 1. Give the editor an arbitrary name (e.g. ClassDiagram tree)
-1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Tree\_ClassDiagram)
+1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Tree_ClassDiagram)
 
 # Adding a New Sirius Editor
 The following instructions describe how new editors created using [Sirius](https://www.eclipse.org/sirius/) <sup>[B](#usage-note-02)</sup> can be plugged into MMINT. Each of these editors typically comprise a single project, e.g.:
@@ -67,7 +67,7 @@ To register the .design project with MMINT:
 1. Expand the added extension ("edu.toronto.cs.se.mmint.editors") one further level down. (e.g. to edu.toronto.cs.se.modelepedia.classdiagram.editor.type1)
 1. Select the result to inpect the extension element details of the editor.
 1. Give the editor an arbitrary name (e.g. ClassDiagram representation)
-1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Representation\_ClassDiagram)
+1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Representation_ClassDiagram)
 
 # Adding a New Operator
 The following instructions describe how to register a new model operator with MMINT.<sup>[C](#usage-note-03)</sup>
@@ -80,19 +80,19 @@ The following instructions describe how to register a new model operator with MM
 1. Select the added extension and expand it two levels down. (e.g. edu.toronto.cs.se.mmint.operators > (operatorType) > edu.toronto.cs.se.modelepedia.classdiagram.operator.type1 (type))
 1. Select the result to inspect the extension element details of the editor type. 
 1. Give the operator type an arbitrary name. (e.g. Slice)
-1. Give the operator type a unique uri. (e.g. http://se.cs.toronto.edu/modelepedia/Operator\_CDSlice)
+1. Give the operator type a unique uri. (e.g. http://se.cs.toronto.edu/modelepedia/Operator_CDSlice)
 1. Search for and specify the class implementing the operator (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.CDSlice)
 1. Specify the supertype of the operator (if any) by:
     1. Right-click the extension element (edu.toronto.cs.se.modelepedia.classdiagram.operator.type1)
     1. Select New > superType.
-    1. Set its URI to be the same as the URI of the supertype's URI (e.g. http://se.cs.toronto.edu/mmint/Operator\_Slice)
+    1. Set its URI to be the same as the URI of the supertype's URI (e.g. http://se.cs.toronto.edu/mmint/Operator_Slice)
 1. Right-click on "(operatorType)" and select New > inputs.
 1. Register each input to the operator (in order) by:
     1. Right-click on "(inputs)" and select New > parameter
     1. Expand "(parameter)" one level down.
     1. Inspect the extension element details of the parameter type (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.type1)
     1. Give the parameter type an arbitrary name (e.g. criterion)
-    1. Give the parameter type a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Operator\_CDSlice-CDRel/criterion)
+    1. Give the parameter type a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Operator_CDSlice-CDRel/criterion)
     1. Specify the supertype of the parameter type (if any) by following analogous instructions as before.
     1. Inspect the extension element details of the parameter type end point (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.typeEndpoint1)
     1. Set its targetTypeUri to be the URI of the target type of the parameter (e.g. http://se.cs.toronto.edu/modelepedia/CDRel) 

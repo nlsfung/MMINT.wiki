@@ -23,7 +23,7 @@ The following instructions assumes that Eclipse is to be installed from scratch.
     1. Make sure Java 10 is listed and seleted. If not, then do so.
 1. Install the additional components in Eclipse.
     1. Select Help > Install New Software
-    1. Choose to work with “Photon - <http://download.eclipse.org/releases/photon>”
+    1. Choose to work with "Photon - <http://download.eclipse.org/releases/photon>"
     1. Search for, select and install the components listed [above](#software-requirements) except Tycho Project Configurators (which is located in a different repository).
     1. Do not restart Eclipse. Instead repeat steps a-c again but:
         1. Add and use the following respository: http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.8.1/N/0.8.1.201704211436/
@@ -52,4 +52,4 @@ The following instructions assume familiarity with the use of [Git](https://git-
         * edu.toronto.cs.se.modelepedia.icse14
 
 ---
-<a name="install-note-01">A</a>: After refreshing, there should be a total of 10 errors, all which relate to “Plugin execution not covered by lifecycle configuration…”.
+<a name="install-note-01">A</a>: After refreshing, there should be a total of 10 errors, all which relate to "Plugin execution not covered by lifecycle configuration...".

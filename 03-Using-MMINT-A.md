@@ -8,9 +8,9 @@ MMINT-A comprises a set of extensions to MMINT, viz.:
 The metamodel and slicers are automatically incorporated into MMINT, and thus do not require further action from the user. However, the workflows must still be incorporated into MMINT, the instructions for which are as follows:
 1. Go to https://github.com/nlsfung/MMINT_Examples/tree/assure18 
 1. Download the MMINTA directory into MMINT's runtime Eclipse directory.
-1. [Start up MMINT](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#starting-up).
+1. [Start up MMINT](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#starting-up).
 1. Import the MMINTA project.
-1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#registering-new-workflows) the workflows:
+1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#registering-new-workflows) the workflows:
     * SliceStep_MMINTA.mid
     * Slice_MMINTA.mid
     * SafetyCaseImpact.mid.
@@ -25,7 +25,7 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 * The system megamodel, which comprises:
     * The system models
     * 2-ary relations between pairs of models <sup>[A](#usage-note-01)</sup>
-* The megamodel of system elements to be modified, created by [using the MID editor](https://github.com/nlsfung/MMINT/wiki/Using-MMINT#using-the-mid-editor) to:
+* The megamodel of system elements to be modified, created by [using the MID editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-mid-editor) to:
     1. Create references to the system models to be modified.
     1. Add a unary relation to each model to specify the model elements to be modified.
 * The megamodel of system elements to be deleted, created by following the instructions above.

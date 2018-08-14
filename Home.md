@@ -5,8 +5,8 @@ what is known to potentially be problematic. As a consequence, there are
 possibly many unknown bugs that have not yet been documented and may 
 alternatives for completing each documented task. Furthermore, familiarity with 
 terms and concepts related to model management and MMINT are assumed; 
-background information on MMINT can be found on [this wiki](https://github.com/
-adisandro/MMINT/wiki).
+background information on MMINT can be found on 
+[this wiki](https://github.com/adisandro/MMINT/wiki).
 
 As shown in the sidebar, this wiki comprises four chapters:
 1. **Installing MMINT** contains instructions for installing MMINT and Eclipse.
