@@ -24,14 +24,14 @@ The following instructions assumes that Eclipse is to be installed from scratch.
 1. Install the additional components in Eclipse.
     1. Select Help > Install New Software
     1. Choose to work with "Photon - <http://download.eclipse.org/releases/photon>"
-    1. Search for, select and install the components listed [above](#software-requirements) except Tycho Project Configurators (which is located in a different repository).
+    1. Search for, select and install the components listed [above](#software-requirements) except Tycho Project Configurators, which is located in a different repository (see [Fig. 1.1](#fig-installing-eclipse)).
     1. Do not restart Eclipse. Instead repeat steps a-c again but:
         1. Add and use the following respository: http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.8.1/N/0.8.1.201704211436/
         1. Select and install Tycho Project Configurators
     1. Close or restart Eclipse to complete the installation process.
 
 [[https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png]]
-**<a name="fig-installing-eclipse">Fig. 1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
+**<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
 
 # Setting Up MMINT
 The following instructions assume familiarity with the use of [Git](https://git-scm.com/) for version control.
@@ -48,11 +48,14 @@ The following instructions assume familiarity with the use of [Git](https://git-
 1. Import the projects for MMINT into Eclipse.
     1. Select File > Import, then General > Existing Projects into Workspace
     1. Choose the cloned MMINT directory as the root directory.
-    1. Under “Options”, check “Search for nested projects”.
-    1. Select all projects starting with “edu.toronto.cs.se” to import, except: <sup>[A](#install-note-01)</sup>
+    1. Under "Options", check "Search for nested projects".
+    1. Select all projects starting with "edu.toronto.cs.se" to import, except (see [Fig. 1.2](#fig-setting-up)): <sup>[A](#install-note-01)</sup>
         * edu.toronto.cs.se.modelepedia.z3.operator
         * edu.toronto.cs.se.modelepedia.classdiagram_mavo.operator
         * edu.toronto.cs.se.modelepedia.icse14
+
+[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png]]
+**<a name="fig-setting-up">Fig. 1.2</a>** A screenshot showing the projects to be imported. 
 
 ---
 <a name="install-note-01">A</a>: After refreshing, there should be a total of 10 errors, all which relate to "Plugin execution not covered by lifecycle configuration...".
