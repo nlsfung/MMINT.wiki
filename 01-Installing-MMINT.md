@@ -30,7 +30,7 @@ The following instructions assumes that Eclipse is to be installed from scratch.
         1. Select and install Tycho Project Configurators
     1. Close or restart Eclipse to complete the installation process.
 
-[[https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png]]](https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png)
 **<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
 
 # Setting Up MMINT
@@ -54,7 +54,7 @@ The following instructions assume familiarity with the use of [Git](https://git-
         * edu.toronto.cs.se.modelepedia.classdiagram_mavo.operator
         * edu.toronto.cs.se.modelepedia.icse14
 
-[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png]]](https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png)
 **<a name="fig-setting-up">Fig. 1.2</a>** A screenshot showing the projects to be imported. 
 
 ---

@@ -22,7 +22,7 @@ The \*.edit project need not be modified for MMINT, but to register the metamode
     1. Inspect its extension element details for its URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
 
 
-[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewMetamodel.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewMetamodel.png]]](https://github.com/nlsfung/MMINT/wiki/images/AddingANewMetamodel.png)
 **<a name="fig-adding-a-new-metamodel">Fig. 4.1</a>** A screenshot showing the extension element details for registering a class diagram metamodel with MMINT.
 
 To register the \*.editor project with MMINT:
@@ -73,7 +73,7 @@ To register the .design project with MMINT:
 1. Give the editor an arbitrary name (e.g. ClassDiagram representation)
 1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Representation_ClassDiagram)
 
-[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewSiriusEditor.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewSiriusEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/AddingANewSiriusEditor.png)
 **<a name="fig-adding-a-new-sirius-editor">Fig. 4.2</a>** A screenshot showing the extension element details for registering a Sirius editor (for class diagrams) with MMINT.
 
 # Adding a New Operator
@@ -105,7 +105,7 @@ The following instructions describe how to register a new model operator with MM
     1. Set its targetTypeUri to be the URI of the target type of the parameter (e.g. http://se.cs.toronto.edu/modelepedia/CDRel) 
 1. Register each output from the operator (in order) by following analogous instructions for the previous step. 
 
-[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png]]](https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png)
 **<a name="fig-adding-a-new-operator">Fig. 4.3</a>** A screenshot showing the addition of a "Slice" operation in MMINT.
 
 ---

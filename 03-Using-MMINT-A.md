@@ -15,7 +15,7 @@ The metamodel and slicers are automatically incorporated into MMINT, and thus do
     * Slice_MMINTA.mid
     * SafetyCaseImpact.mid.
 
-[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINTA.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINTA.png]]](https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINTA.png)
 **<a name="fig-setting-up-mminta">Fig. 3.1</a>** A screenshot showing the Type MID with the workflows for MMINT-A added.
 
 # Preparing the Assessment
@@ -38,7 +38,7 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
     * A 2-ary relation connecting each system model with the safety case
 * The megamodel containing the four megamodels above
 
-[[https://github.com/nlsfung/MMINT/wiki/images/PreparingTheAssessment.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/PreparingTheAssessment.png]]](https://github.com/nlsfung/MMINT/wiki/images/PreparingTheAssessment.png)
 **<a name="fig-preparing-the-assessment">Fig. 3.2</a>** A screenshot showing some of the megamodels required for performing safety case change impact assessment using MMINT-A. From left to right, top to bottom, the megamodels shown are: the overall megamodel, the system megamodel, the modified elements megamodel and the safety case megamodel.
 
 # Performing the Assessment
@@ -52,7 +52,7 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 1. Select MMINT > Run Operator > [workflow] SafetyCaseImpact (see top of [Fig. 3.3](#fig-performing-the-assessment)).
 1. Double-click the output to open the annotated safety case (see bottom of [Fig. 3.3](#fig-performing-the-assessment)).
 
-[[https://github.com/nlsfung/MMINT/wiki/images/PerformingTheAssessment.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/PerformingTheAssessment.png]]](https://github.com/nlsfung/MMINT/wiki/images/PerformingTheAssessment.png)
 **<a name="fig-performing-the-assessment">Fig. 3.3</a>** A screenshot showing, at the top, the safety case change impact assessment workflow being selected for execution and, at the bottom, the resulting annotated safety case.
 
 # Analysing the Results
@@ -68,7 +68,7 @@ The following instructions describe how these tables can be created:
     * "new SafetyCaseStatistics" creates a table summarising the number of different annotations.
     * "new SafetyCaseImpactTrace" creates a table listing the annotations and their source.
 
-[[https://github.com/nlsfung/MMINT/wiki/images/AnalysingTheResults.png]]
+[[[https://github.com/nlsfung/MMINT/wiki/images/AnalysingTheResults.png]]](https://github.com/nlsfung/MMINT/wiki/images/AnalysingTheResults.png)
 **<a name="fig-analysing-the-results">Fig. 3.4</a>** A screenshot showing, from top to bottom, left to right, the overall megamodel for performing safety case change impact assessment, a table summarising the number of different annotations, the annotated safety case, and a table summarising the source of each annotation. 
 
 # Sample Projects
