@@ -6,7 +6,7 @@ The following instructions describe how new metamodels (and their default editor
 
 The first project is the main one containing the Ecore specification of the model as well as the generated code. The other two projects (\*.edit and \*.editor) create an Eclipse plug-in for the metamodel, allowing it to be instantiated.
 
-The \*.edit project need not be modified for MMINT, but to register the metamodel (the main project) with MMINT:
+The \*.edit project need not be modified for MMINT, but to register the metamodel (the main project) with MMINT (see [Fig. 4.1](#fig-adding-a-new-metamodel)):
 1. Open the plugin.xml file for the project.
 1. Select the "Dependencies" tab
 1. Add "edu.toronto.cs.se.mmint" as a dependency (required plug-in)
@@ -20,6 +20,10 @@ The \*.edit project need not be modified for MMINT, but to register the metamode
     1. Expand the extension "org.eclipse.emf.ecore.generated_package"
     1. Select the result (e.g. ClassDiagramPackage).
     1. Inspect its extension element details for its URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
+
+
+[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewMetamodel.png]]
+**<a name="fig-adding-a-new-metamodel">Fig. 4.1</a>** A screenshot showing the extension element details for registering a class diagram metamodel with MMINT.
 
 To register the \*.editor project with MMINT:
 1. Open the plugin.xml file for the project.
@@ -56,7 +60,7 @@ To register the .design project with MMINT:
 1. Select the "Extensions" tab
 1. Add "edu.toronto.cs.se.mmint.editors" as an extension 
 1. Select the added extension and expand it one level down. (e.g. edu.toronto.cs.se.mmint.editors > edu.toronto.cs.se.modelepedia.classdiagram.editor.editorType1 (editorType))
-1. Select the result (edu.toronto.cs.se.modelepedia.classdiagram.editor.editorType1) to inspect the extension element details of the editor type. 
+1. Select the result (edu.toronto.cs.se.modelepedia.classdiagram.editor.editorType1) to inspect the extension element details of the editor type (see top of [Fig. 4.2](#fig-adding-a-new-sirius-editor)). 
 1. Set the modelTypeUri to be the same as the metamodel URI. (e.g. http://se.cs.toronto.edu/modelepedia/ClassDiagram)
 1. Give the editor type an arbitrary ID (e.g. edu.toronto.cs.se.modelepedia.classdiagram.design)
 1. Set isDiagram to true.
@@ -65,9 +69,12 @@ To register the .design project with MMINT:
     1. Select the second result (e.g. ClassDiagram Model (wizard))
     1. Inspect its extension element details for its id (e.g. edu.toronto.cs.se.modelepedia.classdiagram.presentation.ClassDiagramModelWizardID)
 1. Expand the added extension ("edu.toronto.cs.se.mmint.editors") one further level down. (e.g. to edu.toronto.cs.se.modelepedia.classdiagram.editor.type1)
-1. Select the result to inpect the extension element details of the editor.
+1. Select the result to inpect the extension element details of the editor (see bottom of [Fig. 4.2](#fig-adding-a-new-sirius-editor)).
 1. Give the editor an arbitrary name (e.g. ClassDiagram representation)
 1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Representation_ClassDiagram)
+
+[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewSiriusEditor.png]]
+**<a name="fig-adding-a-new-sirius-editor">Fig. 4.2</a>** A screenshot showing the extension element details for registering a Sirius editor (for class diagrams) with MMINT.
 
 # Adding a New Operator
 The following instructions describe how to register a new model operator with MMINT.<sup>[C](#usage-note-03)</sup>
@@ -78,7 +85,7 @@ The following instructions describe how to register a new model operator with MM
 1. Select the "Extensions" tab
 1. Add "edu.toronto.cs.se.mmint.operators" as an extension 
 1. Select the added extension and expand it two levels down. (e.g. edu.toronto.cs.se.mmint.operators > (operatorType) > edu.toronto.cs.se.modelepedia.classdiagram.operator.type1 (type))
-1. Select the result to inspect the extension element details of the editor type. 
+1. Select the result to inspect the extension element details of the editor type (see [Fig. 4.3](#fig-adding-a-new-operator)). 
 1. Give the operator type an arbitrary name. (e.g. Slice)
 1. Give the operator type a unique uri. (e.g. http://se.cs.toronto.edu/modelepedia/Operator_CDSlice)
 1. Search for and specify the class implementing the operator (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.CDSlice)
@@ -97,6 +104,9 @@ The following instructions describe how to register a new model operator with MM
     1. Inspect the extension element details of the parameter type end point (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.typeEndpoint1)
     1. Set its targetTypeUri to be the URI of the target type of the parameter (e.g. http://se.cs.toronto.edu/modelepedia/CDRel) 
 1. Register each output from the operator (in order) by following analogous instructions for the previous step. 
+
+[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png]]
+**<a name="fig-adding-a-new-operator">Fig. 4.3</a>** A screenshot showing the addition of a "Slice" operation in MMINT.
 
 ---
 <a name="usage-note-01">A</a>: A tutorial on using EMF can be found on [vogella.com](http://www.vogella.com/tutorials/EclipseEMF/article.html). However, note that it is not up-to-date as the visual editor for creating EMF models are now based on Sirius instead of GMF. 
