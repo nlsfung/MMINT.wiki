@@ -30,7 +30,7 @@ The following instructions assumes that Eclipse is to be installed from scratch.
         1. Select and install Tycho Project Configurators
     1. Close or restart Eclipse to complete the installation process.
 
-[[https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png]]
+![Installing Eclipse](https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png)
 **<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
 
 # Setting Up MMINT
