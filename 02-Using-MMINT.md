@@ -11,7 +11,7 @@
 * [Registering New Workflows](#registering-new-workflows)
 
 # Starting Up
-1. Run Eclipse. If necessary, switch to the workspace for MMINT.
+1. Run Eclipse. If necessary, switch to the workspace containing the MMINT source files.
 1. Right-click on any MMINT project (e.g. the first one, edu.toronto.cs.se.mavo)
 1. Select Debug As > Eclipse Application (see [Fig. 2.1](#fig-starting-up)). If this option is not available, try another project.
 
@@ -23,21 +23,21 @@ Once these steps are completed, MMINT will launch as a new instance of Eclipse. 
 # Configuring MMINT
 The following configuration options are available in MMINT and can be enabled or disabled by opening up the MMINT menu in the menu bar and selecting or deselecting them (see [Fig. 2.2](#fig-configuring-mmint)).
 
-* **Show icons on links** *Effects to be documented.*
+* **Show icons on links** *Effects to be confirmed.*
 * **Show labels on ModelRel links** Enables labels on newly-created binary links in a model relationship (see [ModelRel Editor](#using-the-modelrel-editor))
 * **Show labels on ModelRel endpoints** Enables labels on the endpoints of newly-created n-ary relationships in a MID (see [MID Editor](#using-the-mid-editor)) or in a ModelRel (see [ModelRel Editor](#using-the-modelrel-editor))
-* **Show labels on Operator endpoints** *Effects to be documented*
-* **Trace Operator execution** Keeps track of any operators used to create models in the MID. This must be enabled to use workflow operators. 
-* **Open editors when Operators create Models** *Effects to be documented*
-* **Delete Models from file system** Enables automatic deletion of models from the file system whenever they are deleted from a megamodel. Since this deletion is irreversible, it is recommendeded that this option be disabled.
-* **Enable Runtime Typing** (Under Polymorphism sub-menu) *Effects to be documented*
-* **Enable Multiple Dispatch** (Under Polymorphism sub-menu) *Effects to be documented*
+* **Show labels on Operator endpoints** *Effects to be confirmed*
+* **Trace Operator execution** Keeps track of any operators used to create models in the MID. It is recommended that this option be enabled as it is required for some operators (e.g. workflows). 
+* **Open editors when Operators create Models** *Effects to be confirmed*
+* **Delete Models from file system** Enables automatic deletion of models from the file system whenever they are deleted from a megamodel (i.e. an instance MID). Since this deletion is irreversible, it is recommendeded that this option be disabled.
+* **Enable Runtime Typing** (Under Polymorphism sub-menu) *Effects to be confirmed*
+* **Enable Multiple Dispatch** (Under Polymorphism sub-menu) *Effects to be confirmed*
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/ConfiguringMMINT.png]]](https://github.com/nlsfung/MMINT/wiki/images/ConfiguringMMINT.png)
 **<a name="fig-configuring-mmint">Fig. 2.2</a>** A screenshot showing the menu for configuring MMINT.
 
 # Inspecting the Type MID
-The Type MID shows all the model types, relation types and operators that have been incorporated into and can be used in MMINT. To inspect it, select MMINT > Open Type MID from the menu bar (see [Fig. 2.3](#fig-inspecting-the-type-mid)).
+The Type MID is a mega-metamodel showing all the model types, relation types and operators that have been incorporated into and can be used in MMINT. To inspect it, select MMINT > Open Type MID from the menu bar (see [Fig. 2.3](#fig-inspecting-the-type-mid)).
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/InspectingTheTypeMid.png]]](https://github.com/nlsfung/MMINT/wiki/images/InspectingTheTypeMid.png)
 **<a name="fig-inspecting-the-type-mid">Fig. 2.3</a>** A screenshot showing the Type MID and the menu item for opening it.
@@ -51,7 +51,7 @@ The Type MID shows all the model types, relation types and operators that have b
 
 # Creating a Megamodel
 1. Right-click on a project (e.g. HelloWorld).
-1. Select New > Other, and search for the Instance MID (see [Fig. 2.5](#fig-creating-a-megamodel)).
+1. Select New > Other, and search for Instance MID (see [Fig. 2.5](#fig-creating-a-megamodel)).
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
 1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. HelloMegamodel.mid).<sup>[B](#usage-note-02)</sup> Click "Finish" to create new, empty megamodel.
 1. Use the [MID Editor](#using-the-mid-editor) to populate the megamodel.
@@ -71,6 +71,12 @@ To create a reference to a model in a different MID:
 1. Right-click the MID and select "Create Shortcut…"
 1. Search for and select the model to reference to.
 
+To create a new binary model relation inside a MID:
+1. Select "New Binary Rel" on the palette.
+1. Click and hold on the source model of the relation.
+1. Drag a connection to the target model of the relation.
+1. Use the [ModelRel editor](#using-the-modelrel-editor) to edit which specific model elements are related.
+
 To create a new n-ary model relation inside a MID:
 1. Select "New Nary Rel" on the palette and click on the MID.
 1. Choose "ModelRel" as the model relationship type, and give it a name.
@@ -80,30 +86,30 @@ To create a new n-ary model relation inside a MID:
 1. Use the [ModelRel editor](#using-the-modelrel-editor) to edit which specific model elements are related.
 
 To operate on a collection of models inside a MID:
-1. Select all models and relations to be operated on (using Ctrl-Click). <sup>[C](#usage-note-03)</sup>
+1. Select all models and relations required as inputs to the operator (using Ctrl-Click). <sup>[C](#usage-note-03)</sup>
 1. Right-click and select the desired operator under MMINT > Run Operator (see [Fig. 2.6](#fig-using-the-mid-editor)). For higher-order operators, further operators must be selected as input.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/UsingTheMidEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/UsingTheMidEditor.png)
 **<a name="fig-using-the-mid-editor">Fig. 2.6</a>** A screenshot showing a megamodel and a list of actions that can be performed on the selected "powerSD_GSN" safety case model.
 
 # Using the ModelRel Editor
-The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together (see [Fig. 2.7](#fig-using-the-modelrel-editor)).
+The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for each model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together (see [Fig. 2.7](#fig-using-the-modelrel-editor)).
 
 1. Double-click on a model relation to open the editor.
 1. Open the "Outline" view in Eclipse if not open already.
     1. Select on the menu bar Window > Show View > Other...
     1. Look for and select the Outline view.
 1. Add model elements to the relation.
-    1. Find each one in the Outline view.
-    1. Drag each one onto the appropriate yellow box.
+    1. Find the desired model element in the Outline view.
+    1. Click and drag the desired model element from the Outline view onto the appropriate yellow box.
 1. Connect the model elements together as appropriate.
-    *  For a binary mapping:
+    *  For a binary mapping between model elements:
         1. Select "New Binary Mapping" in the palette.
         1. Drag from one model element to the other. <sup>[D](#usage-note-04)</sup>
     * For an n-ary mapping:
         1. Select "New Nary Mapping" in the palette and click on an empty space.
-        1. Give the mapping an appropriate name.
-        1. Select "Conect Model Element" in the palette.
+        1. Give the mapping an optional name.
+        1. Select "Connect Model Element" in the palette.
         1. Drag from the mapping to the appropriate model element.
         1. Repeat the previous two steps as appropriate.
 
@@ -121,13 +127,13 @@ The ModelRel editor shows which model elements are related to each other in a mo
 **<a name="fig-creating-a-workflow">Fig. 2.8</a>** A screenshot showing the wizard for creating a workflow MID (as opposed to an instance MID).
 
 # Using the Workflow Editor
-Workflows are visualised in the same manner as megamodels, but the models in workflows capture the types of the inputs and outputs and do not correspond to specific model instances. To create a new workflow:
+Workflows are visualised in the same manner as megamodels, but the models in workflows represent the types of input, output and intermediary models that are instantiated when the workflow is executed. To create a new workflow:
 
 1. Add a new input model to the workflow.
     1. Click on "New Model" on the palette and then on an empty area of the workflow.
     1. Select the desired model type.
 1. Repeat the first step until all input models are added. The order the input models are added to the workflow determines the order in which the models must be selected to be operated on.
-1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow (see [Fig. 2.9](#fig-using-the-workflow-editor)). The leaf models form the outputs of the workflow.
+1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow (see [Fig. 2.9](#fig-using-the-workflow-editor)). Repeating this process creates a series of operator applications starting with the input models and ending with the output models.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/UsingTheWorkflowEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/UsingTheWorkflowEditor.png)
 **<a name="fig-using-the-workflow-editor">Fig. 2.9</a>** A screenshot showing the workflow editor. In this case, the workflow accepts two MIDs and two MIDRels as inputs, and a new model operator is being added to w3.

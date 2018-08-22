@@ -20,18 +20,22 @@ The metamodel and slicers are automatically incorporated into MMINT, and thus do
 
 # Preparing the Assessment
 To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid), the following inputs are required (see [Fig. 3.2](#fig-preparing-the-assessment)):
-* The system models, which can be one of the following:
+* The system models, which can include any of the following:
     * Class Diagram
     * Sequence Diagram
     * State Machine
 * The system safety case
 * The system megamodel, which comprises:
     * The system models
-    * 2-ary relations between pairs of models <sup>[A](#usage-note-01)</sup>
-* The megamodel of system elements to be modified, created by [using the MID editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-mid-editor) to:
+    * 2-ary relations between pairs of models expressing the dependencies between them <sup>[A](#usage-note-01)</sup>
+* The modified elements megamodel, which identify the system elements to be modified and is created as follows [using the MID editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-mid-editor):
     1. Create references to the system models to be modified.
-    1. Add a unary relation to each model to specify the model elements to be modified.
-* The megamodel of system elements to be deleted, created by following the instructions above.
+    1. Add a unary relation to each model.
+    1. Use the [ModelRel editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-modelrel-editor) to populate each unary relation with the modified model elements.
+* The deleted elements megamodel, which identify the system elements to be deleted and is created as follows [using the MID editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-mid-editor):
+    1. Create references to the system models to be modified.
+    1. Add a unary relation to each model.
+    1. Use the [ModelRel editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-modelrel-editor) to populate each unary relation with the deleted model elements.
 * The megamodel for the safety case containing:
     * The safety case
     * A reference to each system model

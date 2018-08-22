@@ -1,9 +1,9 @@
 # Software Requirements
-Below is a list of the prerequisites for running MMINT. Optional software are indicated as such with an explanation of the circumstances under which they are required or recommended. Details of installing Eclipse are provided in the [following section](#installing-eclipse).
+Below is a list of the prerequisites for running MMINT. Optional software are indicated as such with an explanation of the circumstances under which they are required or recommended. 
 
 * Java 10 JDK 
 * Git (Optional. For keeping MMINT up-to-date.)
-* Eclipse Modeling Tools, Photon Release w/ the following additional components:
+* Eclipse Modeling Tools, Photon Release w/ the following extra add-ons (see the [following section](#installing-eclipse) for instructions):
     * Acceleo
     * ATL SDK (Required for class diagrams)
     * m2e - Maven Integration for Eclipse (Optional. For build automation.)
@@ -13,7 +13,7 @@ Below is a list of the prerequisites for running MMINT. Optional software are in
     * Tycho Project Configurators (Optional. For build automation.)
 
 # Installing Eclipse
-The following instructions assumes that Eclipse is to be installed from scratch. If a version of Eclipse Photon already exists, then the instructions may need to be modified accordingly depending on which additional components are missing.
+The following instructions assume that Eclipse Modeling Tools (and the extra add-ons) are to be installed from scratch. If a version of Eclipse Photon already exists, then the instructions may need to be modified accordingly depending on which add-ons are missing.
 
 1. Download installer for Eclipse Photon (http://www.eclipse.org/photon/)
 1. Execute installer and choose to install Eclipse Modeling Tools.
@@ -34,7 +34,7 @@ The following instructions assumes that Eclipse is to be installed from scratch.
 **<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
 
 # Setting Up MMINT
-The following instructions assume familiarity with the use of [Git](https://git-scm.com/) for version control.
+The following instructions describe how to install MMINT (from source) and assume familiarity with the use of [Git](https://git-scm.com/) for version control.
 
 1. Go to a directory to contain the source files for MMINT (e.g. ~/Documents).
 1. Clone one of the following Git repositories for MMINT
@@ -49,13 +49,13 @@ The following instructions assume familiarity with the use of [Git](https://git-
     1. Select File > Import, then General > Existing Projects into Workspace
     1. Choose the cloned MMINT directory as the root directory.
     1. Under "Options", check "Search for nested projects".
-    1. Select all projects starting with "edu.toronto.cs.se" to import, except (see [Fig. 1.2](#fig-setting-up)): <sup>[A](#install-note-01)</sup>
+    1. Select all projects starting with "edu.toronto.cs.se" to import, except (see [Fig. 1.2](#fig-setting-up)): 
         * edu.toronto.cs.se.modelepedia.z3.operator
         * edu.toronto.cs.se.modelepedia.classdiagram_mavo.operator
         * edu.toronto.cs.se.modelepedia.icse14
 
+After refreshing, Eclipse will report 10 errors that "plugin execution [is] not covered by lifecycle configuration". These errors do not have clear, observable impact on MMINT and can therefore be ignored.
+
 [[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png]]](https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png)
 **<a name="fig-setting-up">Fig. 1.2</a>** A screenshot showing the projects to be imported. 
 
----
-<a name="install-note-01">A</a>: After refreshing, there should be a total of 10 errors, all which relate to "Plugin execution not covered by lifecycle configuration...".
