@@ -34,13 +34,13 @@ The following instructions assume that Eclipse Modeling Tools (and the extra add
 **<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
 
 # Setting Up MMINT
-The following instructions describe how to install MMINT (from source) and assume familiarity with the use of [Git](https://git-scm.com/) for version control.
+The following instructions describe how to install MMINT and MMINT-A from source and assume familiarity with the use of [Git](https://git-scm.com/) for version control. If the latest updates of MMINT-A are not required, then it is also possible to install MMINT and MMINT-A from binary packages, the instructions for which can be found at [here](https://github.com/adisandro/MMINT/wiki/Install#binary-packages).
 
 1. Go to a directory to contain the source files for MMINT (e.g. ~/Documents).
 1. Clone one of the following Git repositories for MMINT
     * https://github.com/adisandro/MMINT.git is the official repository
-    * https://github.com/nlsfung/MMINT.git contains the most recent updates
-1. Check out the “develop” branch of MMINT
+    * https://github.com/nlsfung/MMINT.git contains the most recent updates for MMINT-A.
+1. Check out the "develop" branch of MMINT
 1. Open Eclipse. Optionally, set the cloned MMINT directory to be the workspace.
     1. Select File > Workspace > Other... and look for the MMINT directory
 1. Open the Java perspective.

@@ -50,6 +50,8 @@ The Type MID is a mega-metamodel showing all the model types, relation types and
 **<a name="fig-creating-a-new-project">Fig. 2.4</a>** A screenshot showing the type of projects to create for MMINT.
 
 # Creating a Megamodel
+The following instructions describe how to create megamodels in MMINT. Note that megamodels are also referred to as **instance MID**s (Model Interconnection Diagrams) in MMINT, but to clearly distinguish between instance MIDs for megamodels and workflow MIDs for workflows, this manual will mainly use the terms "megamodel" (and "workflow") instead.
+
 1. Right-click on a project (e.g. HelloWorld).
 1. Select New > Other, and search for Instance MID (see [Fig. 2.5](#fig-creating-a-megamodel)).
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
@@ -60,12 +62,16 @@ The Type MID is a mega-metamodel showing all the model types, relation types and
 **<a name="fig-creating-a-megamodel">Fig. 2.5</a>** A screenshot showing the creation of an instance MID (i.e. a megamodel).
 
 # Using the MID Editor
-To create a new model inside a MID:
+To create a new model using the MID editor:
 1. Select "New Model" on the palette and click on an empty space in the MID.
 1. Search for the desired model and editor (e.g. ClassDiagram representation).
 1. Follow the instructions specific to the selected model and editor. E.g. for Sirius:
     1. Give the model an appropriate name (e.g. HelloClassDiagram).
     1. Choose the root of the meta-model (e.g. Class Diagram) as the model object.
+
+To import an existing model into a MID:
+1. Select "Import Model" on the palette and click on an empty space in the MID.
+1. Search for and select the desired model to import. 
 
 To create a reference to a model in a different MID:
 1. Right-click the MID and select "Create Shortcut…"
