@@ -1,9 +1,12 @@
 # Setting Up MMINT-A
-MMINT-A comprises a set of extensions to MMINT, viz.:
+As mentioned in the [home page](https://github.com/nlsfung/MMINT/wiki/) 
+MMINT-A provides model management support for system safety assurance including 
+safety case development and analysis. To achieve this, it comprises a set of 
+extensions to MMINT, viz.:
 * A safety case metamodel (and accompanying editor)
 * Safety case slicers for propagating change impact
 * A workflow for performing change impact assessment on the system models
-* The complete safety case change impact assessment workflow
+* The complete safety case change impact assessment workflow that determines the potential impact of the given system changes on associated safety case. 
 
 The metamodel and slicers are automatically incorporated into MMINT, and thus do not require further action from the user. However, the workflows must still be incorporated into MMINT, the instructions for which are as follows:
 1. Go to https://github.com/nlsfung/MMINT_Examples/tree/assure18 
@@ -56,6 +59,12 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 1. Select MMINT > Run Operator > [workflow] SafetyCaseImpact (see top of [Fig. 3.3](#fig-performing-the-assessment)).
 1. Double-click the output to open the annotated safety case (see bottom of [Fig. 3.3](#fig-performing-the-assessment)).
 
+As shown in the bottom of [Fig. 3.3](#fig-performing-the-assessment), MMINT-A distinguishes between four types of impact:
+* Reuse (check mark), which indicates that the element is not impacted.
+* Recheck state (circular arrow with subscript "S"), which indicates that while the element's content, while reusable, may no longer be valid.
+* Recheck content (circular arrow with subscript "C"), which indicates the content of the element may require revision.
+* Revise (exclamation mark), which indicates that the element's contents requires changing.
+
 [[[https://github.com/nlsfung/MMINT/wiki/images/PerformingTheAssessment.png]]](https://github.com/nlsfung/MMINT/wiki/images/PerformingTheAssessment.png)
 **<a name="fig-performing-the-assessment">Fig. 3.3</a>** A screenshot showing, at the top, the safety case change impact assessment workflow being selected for execution and, at the bottom, the resulting annotated safety case.
 
@@ -63,6 +72,8 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 Apart from the standard graphical view of safety cases, MMINT-A can also generate tables summarising (see [Fig. 3.4](#fig-analysing-the-results)):
 * The amount of impact the given change has on the safety case. 
 * The source of each annotation on the safety case.
+
+For the first tabular representation (see top-right of [Fig. 3.4](#fig-analysing-the-results)), each row corresponds to a different annotation and each column a different safety case element type. Thus each cell in the table summarises the number (and percentage) of safety case elements of the corresponding type that has the corresponding annotation. For the second tabular representation (see bottom-right of [Fig. 3.4](#fig-analysing-the-results)), each row details a specific safety case element, its annotation and the source of the impact (if any).
 
 The following instructions describe how these tables can be created:
 1. Go to the Model Explorer in Eclipse, and expand the annotated safety case.
@@ -78,7 +89,7 @@ The following instructions describe how these tables can be created:
 # Sample Projects
 https://github.com/nlsfung/MMINT_Examples/tree/assure18 contains some sample projects for executing the safety case change impact assessment workflow. These projects, and their main models and megamodels, are as follows:
 
-* PowerSlidingDoor (PSD)
+* PowerSlidingDoor (PSD), which is for assuring the safety of a sample powered sliding door system in cars.
     * **powerSD.classdiagram** The class diagram for the PSD system
     * **powerSD.safetycase** The safety case for the PSD system
     * **powerSD.sequencediagram** The sequence diagram for the PSD system
@@ -88,7 +99,7 @@ https://github.com/nlsfung/MMINT_Examples/tree/assure18 contains some sample pro
     * **SliceDeleted.mid(diag)** The megamodel of deletions
     * **SliceModified.mid(diag)** The megamodel of modifications
 
-* LaneManagementSystem (LMS)
+* LaneManagementSystem (LMS), which is for assuring the safety of a sample lane management system in cars.
     * **lms_cd.classdiagram** The LMS class diagram
     * **lms_cia.mid(diag)** The megamodel for running the workflow
     * **lms_deleted.mid(diag)** The megamodel of deletions

@@ -7,14 +7,14 @@ new operators in Java and plug in new model types (i.e. metamodels) for
 use in megamodels. For example, MMINT-A (MMINT for Assurance) comprises a safety 
 case metamodel and a safety case change impact assessment workflow to, 
 respectively, create safety cases for any system and assess how they may be 
-impacted by any given changes to the system design. 
+impacted by any given changes to the system design. Other extensions which make 
+up MMINT-A are summarised in 
+[Ch. 3](https://github.com/nlsfung/MMINT/wiki/03-Using-MMINT-A#setting-up-mmint-a).
 
 As shown in the sidebar, this wiki comprises four chapters:
 1. **Installing MMINT** contains instructions for installing MMINT and Eclipse.
 1. **Using MMINT** documents the features of MMINT and how to use them.
-1. **Using MMINT-A** contains instructions on setting up and using MMINT-A, 
-which is a set of extensions on top of MMINT for performaing change impact 
-assessment on assurance cases.
+1. **Using MMINT-A** contains instructions on setting up and using MMINT-A. 
 1. **Extending MMINT** documents how to incorporate personal extensions into 
 MMINT, such as new metamodels and new model operators.
 
