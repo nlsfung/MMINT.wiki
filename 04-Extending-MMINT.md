@@ -1,10 +1,10 @@
 # Adding a New Metamodel (and Basic Editor)
-The following instructions describe how new metamodels (and their default editors) in Eclipse can be plugged into MMINT. These metamodels are created using [EMF](https://www.eclipse.org/modeling/emf/) <sup>[A](#usage-note-01)</sup> and comprise three projects, e.g.:
+The following instructions describe how new metamodels (and their default editors) in Eclipse can be plugged into MMINT. These metamodels are created using [EMF](https://www.eclipse.org/modeling/emf/) and generally comprise three projects<sup>[A](#usage-note-01)</sup>, e.g.:
 * edu.toronto.cs.se.modelepedia.classdiagram
 * edu.toronto.cs.se.modelepedia.classdiagram.edit
 * edu.toronto.cs.se.modelepedia.classdiagram.editor
 
-The first project is the main one containing the Ecore specification of the model as well as the generated code. The other two projects (\*.edit and \*.editor) create an Eclipse plug-in for the metamodel, allowing it to be instantiated.
+The first project is the main one containing the Ecore specification of the model as well as the generated code. The other two projects (\*.edit and \*.editor) create an Eclipse plug-in for the metamodel, allowing it to be instantiated and edited (in a tree representation).
 
 The \*.edit project need not be modified for MMINT, but to register the metamodel (the main project) with MMINT (see [Fig. 4.1](#fig-adding-a-new-metamodel)):
 1. Open the plugin.xml file for the project.
@@ -49,7 +49,7 @@ To register the \*.editor project with MMINT:
 1. Give the editor a unique URI (e.g. http://se.cs.toronto.edu/modelepedia/Tree_ClassDiagram)
 
 # Adding a New Sirius Editor
-The following instructions describe how new editors created using [Sirius](https://www.eclipse.org/sirius/) <sup>[B](#usage-note-02)</sup> can be plugged into MMINT. Each of these editors typically comprise a single project, e.g.:
+The following instructions describe how new model editors created using [Sirius](https://www.eclipse.org/sirius/) <sup>[B](#usage-note-02)</sup> can be plugged into MMINT. Sirius is the main framework for creating graphical editors in Eclipse Photon, and each of these editors typically comprise a single project, e.g.:
 * edu.toronto.cs.se.modelepedia.classdiagram.design
 
 To register the .design project with MMINT:
@@ -104,6 +104,8 @@ The following instructions describe how to register a new model operator with MM
     1. Inspect the extension element details of the parameter type end point (e.g. edu.toronto.cs.se.modelepedia.classdiagram.operator.typeEndpoint1)
     1. Set its targetTypeUri to be the URI of the target type of the parameter (e.g. http://se.cs.toronto.edu/modelepedia/CDRel) 
 1. Register each output from the operator (in order) by following analogous instructions for the previous step. 
+
+Once MMINT is restarted, any new metamodels and operators that were added will appear in the [Type MID](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#inspecting-the-type-mid) and be available for use in the instance and workflow MIDs.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png]]](https://github.com/nlsfung/MMINT/wiki/images/AddingANewOperator.png)
 **<a name="fig-adding-a-new-operator">Fig. 4.3</a>** A screenshot showing the addition of a "Slice" operation in MMINT.
