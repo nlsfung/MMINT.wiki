@@ -8,9 +8,10 @@ extensions to MMINT, viz.:
 * A workflow for performing change impact assessment on the system models
 * The complete safety case change impact assessment workflow that determines the potential impact of the given system changes on associated safety case. 
 
-The metamodel and slicers are automatically incorporated into MMINT, and thus do not require further action from the user. However, the workflows must still be incorporated into MMINT, the instructions for which are as follows:
-1. Go to https://github.com/nlsfung/MMINT_Examples/tree/assure18 
-1. Download the MMINTA directory into MMINT's runtime Eclipse directory.
+The metamodel and slicers are automatically incorporated into MMINT, and thus do not require further action from the user. However, the workflows must still be incorporated into MMINT, the instructions for which are as follows (assuming familiarity with [Git](https://git-scm.com/)):
+1. Convert MMINT's runtime Eclipse directory into a Git repository.
+1. Add https://github.com/nlsfung/MMINT_Examples.git as a remote repository.
+1. Pull the contents of the remote repository and switch to branch assure18.
 1. [Start up MMINT](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#starting-up).
 1. Import the MMINTA project.
 1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#registering-new-workflows) the workflows (see [Fig. 3.1](#fig-setting-up-mminta)):
