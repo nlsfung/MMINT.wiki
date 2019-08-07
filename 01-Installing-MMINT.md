@@ -21,15 +21,18 @@ The following instructions assume that Eclipse Modeling Tools (and the extra add
     1. Make sure Java 12 is listed and seleted. If not, then do so.
       1. Click "Add..", select "Standard VM" and click "Next".
       1. Click "Directory" and search for the home directory of Java 12 (e.g. C:\Program Files\Java\jdk-12).
-      1. Click finish and check the added Java JDK to make it the default.
+      1. Click finish and check the added Java JDK to make it the default (see [Fig. 1.1](#fig-configuring-java)).
 1. Install the additional components in Eclipse.
     1. Select Help > Install New Software
     1. Choose to work with "2019-06 - <http://download.eclipse.org/releases/2019-06>"
-    1. Search for, select and install the components listed [above](#software-requirements) (see [Fig. 1.1](#fig-installing-eclipse)).
+    1. Search for, select and install the components listed [above](#software-requirements) (see [Fig. 1.2](#fig-installing-eclipse)).
     1. Close or restart Eclipse to complete the installation process.
 
+[[[https://github.com/nlsfung/MMINT/wiki/images/SettingTheDefaultJDK.png]]](https://github.com/nlsfung/MMINT/wiki/images/SettingTheDefaultJDK.png)
+**<a name="fig-configuring-java">Fig. 1.1</a>** A screenshot showing Java 12 being set to default.
+
 [[[https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png]]](https://github.com/nlsfung/MMINT/wiki/images/InstallingEclipse.png)
-**<a name="fig-installing-eclipse">Fig. 1.1</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo, and it has been installed already.
+**<a name="fig-installing-eclipse">Fig. 1.2</a>** A screenshot of the screen for installing new software in Eclipse. In this case, the target software is Acceleo.
 
 # Setting Up MMINT
 The following instructions describe how to install MMINT and MMINT-A from source and assume familiarity with the use of [Git](https://git-scm.com/) for version control. Furthermore, it assumes that the user will be adding his or her own extensions to MMINT. If neither user extensions nor the latest updates of MMINT-A are required, then it is also possible to install MMINT and MMINT-A from binary packages, the instructions for which can be found at [here](https://github.com/adisandro/MMINT/wiki/Install#binary-packages).
@@ -47,11 +50,11 @@ The following instructions describe how to install MMINT and MMINT-A from source
     1. Select File > Import, then General > Existing Projects into Workspace
     1. Choose the cloned MMINT directory (e.g. ~/Documents/MMINT) as the root directory.
     1. Under "Options", check "Search for nested projects".
-    1. Select all projects starting with "edu.toronto.cs.se" to import, except (see [Fig. 1.2](#fig-setting-up)): 
+    1. Select all projects starting with "edu.toronto.cs.se" to import, except (see [Fig. 1.3](#fig-setting-up)): 
         * edu.toronto.cs.se.modelepedia.z3.operator
         * edu.toronto.cs.se.modelepedia.classdiagram_mavo.operator
         * edu.toronto.cs.se.modelepedia.icse14
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png]]](https://github.com/nlsfung/MMINT/wiki/images/SettingUpMMINT.png)
-**<a name="fig-setting-up">Fig. 1.2</a>** A screenshot showing the projects to be imported. 
+**<a name="fig-setting-up">Fig. 1.3</a>** A screenshot showing the projects to be imported. 
 
