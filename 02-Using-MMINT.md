@@ -3,6 +3,7 @@
 * [Configuring MMINT](#configuring-mmint)
 * [Inspecting the Type MID](#inspecting-the-type-mid)
 * [Inspecting an Operator](#inspecting-an-operator)
+* [Inspecting a Workflow](#inspecting-a-workflow)
 * [Creating a New Project](#creating-a-new-project)
 * [Creating a Megamodel](#creating-a-megamodel)
 * [Using the MID Editor](#using-the-mid-editor)
