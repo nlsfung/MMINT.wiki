@@ -2,6 +2,7 @@
 * [Starting Up](#starting-up)
 * [Configuring MMINT](#configuring-mmint)
 * [Inspecting the Type MID](#inspecting-the-type-mid)
+* [Inspecting an Operator](#inspecting-an-operator)
 * [Creating a New Project](#creating-a-new-project)
 * [Creating a Megamodel](#creating-a-megamodel)
 * [Using the MID Editor](#using-the-mid-editor)
@@ -53,24 +54,35 @@ To determine which operator can be applied to a selection of model and model rel
 [[[https://github.com/nlsfung/MMINT/wiki/images/InspectingTheOperatorInputs.png]]](https://github.com/nlsfung/MMINT/wiki/images/InspectingTheOperatorInputs.png)
 **<a name="fig-inspecting-the-operator-inputs">Fig. 2.5</a>** A screenshot of the plugin.xml file with details of the inputs to the ModelRelPropagation operator. This operator accepts two inputs, original and trace, both of which are model relations.
 
+# Inspecting a Workflow
+To determine the order of the inputs of a workflow (see [Fig. 2.6](#fig-inspecting-the-workflow-inputs)):
+1. Open the workflow's .mid and .middiag files.
+1. Determine the inputs of the workflow by searching the .middiag file for all boxes with no arrows pointing towards them.
+    1. The yellow ones represent input models (or megamodels).
+    1. The grey ones represent input model relations.
+1. Determine the order of the inputs by checking the list of models in the .mid file.
+
+[[[https://github.com/nlsfung/MMINT/wiki/images/InspectingTheWorkflowInputs.png]]](https://github.com/nlsfung/MMINT/wiki/images/InspectingTheWorkflowInputs.png)
+**<a name="fig-inspecting-the-workflow-inputs">Fig. 2.6</a>** A screenshot of .mid and .middiag files for the SafetyCaseImpact workflow. This operator accepts four inputs (in this specific order): SysMega, SysMod, SysDel and SafetyMega.
+
 # Creating a New Project
-1. Select File > New > Project > Sirius > Modeling Project (see [Fig. 2.6](#fig-creating-a-new-project)).
+1. Select File > New > Project > Sirius > Modeling Project (see [Fig. 2.7](#fig-creating-a-new-project)).
 1. Give the project a name (e.g. HelloWorld) and choose a location for the project if desired.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/CreatingANewProject.png]]](https://github.com/nlsfung/MMINT/wiki/images/CreatingANewProject.png)
-**<a name="fig-creating-a-new-project">Fig. 2.6</a>** A screenshot showing the type of projects to create for MMINT.
+**<a name="fig-creating-a-new-project">Fig. 2.7</a>** A screenshot showing the type of projects to create for MMINT.
 
 # Creating a Megamodel
 The following instructions describe how to create megamodels in MMINT. Note that megamodels are also referred to as **instance MID**s (Model Interconnection Diagrams) in MMINT, but to clearly distinguish between instance MIDs for megamodels and workflow MIDs for workflows, this manual will mainly use the terms "megamodel" (and "workflow") instead.
 
 1. Right-click on a project (e.g. HelloWorld).
-1. Select New > Other, and search for Instance MID (see [Fig. 2.7](#fig-creating-a-megamodel)).
+1. Select New > Other, and search for Instance MID (see [Fig. 2.8](#fig-creating-a-megamodel)).
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. HelloMegamodel.middiag).<sup>[A](#usage-note-01)</sup> Click "Next" to continue. 
 1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. HelloMegamodel.mid).<sup>[B](#usage-note-02)</sup> Click "Finish" to create new, empty megamodel.
 1. Use the [MID Editor](#using-the-mid-editor) to populate the megamodel.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/CreatingAMegamodel.png]]](https://github.com/nlsfung/MMINT/wiki/images/CreatingAMegamodel.png)
-**<a name="fig-creating-a-megamodel">Fig. 2.7</a>** A screenshot showing the creation of an instance MID (i.e. a megamodel).
+**<a name="fig-creating-a-megamodel">Fig. 2.8</a>** A screenshot showing the creation of an instance MID (i.e. a megamodel).
 
 # Using the MID Editor
 To create a new model using the MID editor:
@@ -104,13 +116,13 @@ To create a new n-ary model relation inside a MID:
 
 To operate on a collection of models inside a MID:
 1. Select in the appropriate order <sup>[C](#usage-note-03)</sup> all models and relations required as inputs to the operator (using Ctrl-Click).
-1. Right-click and select the desired operator under MMINT > Run Operator (see [Fig. 2.8](#fig-using-the-mid-editor)). For higher-order operators, further operators must be selected as input.
+1. Right-click and select the desired operator under MMINT > Run Operator (see [Fig. 2.9](#fig-using-the-mid-editor)). For higher-order operators, further operators must be selected as input.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/UsingTheMidEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/UsingTheMidEditor.png)
-**<a name="fig-using-the-mid-editor">Fig. 2.8</a>** A screenshot showing a megamodel and a list of actions that can be performed on the selected "powerSD_CD" class diagram.
+**<a name="fig-using-the-mid-editor">Fig. 2.9</a>** A screenshot showing a megamodel and a list of actions that can be performed on the selected "powerSD_CD" class diagram.
 
 # Using the ModelRel Editor
-The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for each model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together (see [Fig. 2.9](#fig-using-the-modelrel-editor)).
+The ModelRel editor shows which model elements are related to each other in a model relation. In a newly created model relation, no elements are related to each other, thus the editor would display a collection of empty yellow boxes, one for each model connected by the relation. The following instructions describe how these boxes can be populated with model elements that can then be related together (see [Fig. 2.10](#fig-using-the-modelrel-editor)).
 
 1. Double-click on a model relation to open the editor.
 1. Open the "Outline" view in Eclipse if not open already.
@@ -131,17 +143,17 @@ The ModelRel editor shows which model elements are related to each other in a mo
         1. Repeat the previous two steps as appropriate.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/UsingTheModelRelEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/UsingTheModelRelEditor.png)
-**<a name="fig-using-the-modelrel-editor">Fig. 2.9</a>** A screenshot showing the ModelRel editor. The bottom left shows the Outline view which can be used to populate the yellow boxes with model elements. In this case, all model elements are related to each other by binary mappings.
+**<a name="fig-using-the-modelrel-editor">Fig. 2.10</a>** A screenshot showing the ModelRel editor. The bottom left shows the Outline view which can be used to populate the yellow boxes with model elements. In this case, all model elements are related to each other by binary mappings.
 
 # Creating a Workflow
 1. Right-click on a project (e.g. HelloWorld).
-1. Select New > Other, and search for the Workflow MID (see [Fig. 2.10](#fig-creating-a-workflow)).
+1. Select New > Other, and search for the Workflow MID (see [Fig. 2.11](#fig-creating-a-workflow)).
 1. Choose the appropriate parent directory and file name for the MID diagram (e.g. sayHello.middiag). Click "Next" to continue. 
 1. Choose the appropriate parent directory and file name for the MID domain model underlying the MID diagram (e.g. sayHello.mid). Click "Finish" to create new, empty workflow.
 1. Use the [Workflow Editor](#using-the-workflow-editor) to populate the workflow.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/CreatingAWorkflow.png]]](https://github.com/nlsfung/MMINT/wiki/images/CreatingAWorkflow.png)
-**<a name="fig-creating-a-workflow">Fig. 2.10</a>** A screenshot showing the wizard for creating a workflow MID (as opposed to an instance MID).
+**<a name="fig-creating-a-workflow">Fig. 2.11</a>** A screenshot showing the wizard for creating a workflow MID (as opposed to an instance MID).
 
 # Using the Workflow Editor
 Workflows are visualised in the same manner as megamodels, but the models in workflows represent the types of input, output and intermediary models that are instantiated when the workflow is executed. To create a new workflow:
@@ -150,20 +162,20 @@ Workflows are visualised in the same manner as megamodels, but the models in wor
     1. Click on "New Model" on the palette and then on an empty area of the workflow.
     1. Select the desired model type.
 1. Repeat the first step until all input models are added. The order the input models are added to the workflow determines the order in which the models must be selected to be operated on.
-1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow (see [Fig. 2.11](#fig-using-the-workflow-editor)). Repeating this process creates a series of operator applications starting with the input models and ending with the output models.
+1. Follow the steps of operating on megamodels (see [Using the MID Editor](#using-the-mid-editor)) to add the appropriate operators to the worklow (see [Fig. 2.12](#fig-using-the-workflow-editor)). Repeating this process creates a series of operator applications starting with the input models and ending with the output models.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/UsingTheWorkflowEditor.png]]](https://github.com/nlsfung/MMINT/wiki/images/UsingTheWorkflowEditor.png)
-**<a name="fig-using-the-workflow-editor">Fig. 2.11</a>** A screenshot showing the workflow editor. In this case, the workflow accepts two MIDs and two MIDRels as inputs, and a new model operator is being added to w3.
+**<a name="fig-using-the-workflow-editor">Fig. 2.12</a>** A screenshot showing the workflow editor. In this case, the workflow accepts two MIDs and two MIDRels as inputs, and a new model operator is being added to w3.
 
 # Registering New Workflows
 Before they can be used like other operators, newly created workflows must be registered in MMINT by following the instructions below:
 1. Open the [Type MID](#inspecting-the-type-mid).
 1. Click on "New Operator Type" in the palette and select an empty spot in the Type MID.
-1. Look for and select the workflow to add to the MID (see [Fig. 2.12](#fig-registering-new-workflows)).
+1. Look for and select the workflow to add to the MID (see [Fig. 2.13](#fig-registering-new-workflows)).
 1. Change the name of the workflow if desired.
 
 [[[https://github.com/nlsfung/MMINT/wiki/images/RegisteringNewWorkflows.png]]](https://github.com/nlsfung/MMINT/wiki/images/RegisteringNewWorkflows.png)
-**<a name="fig-registering-new-workflows">Fig. 2.12</a>** A screenshot showing the window for adding new workflow operators to the Type MID.
+**<a name="fig-registering-new-workflows">Fig. 2.13</a>** A screenshot showing the window for adding new workflow operators to the Type MID.
 
 ---
 <a name="usage-note-01">A</a>: The MID diagram is the graphical visualisation of a megamodel, which is built on top of the [Graphical Modeling Framework (GMF)](http://www.eclipse.org/modeling/gmp) in Eclipse. 
