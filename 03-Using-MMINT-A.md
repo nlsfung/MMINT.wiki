@@ -6,12 +6,12 @@ extensions to MMINT, viz.:
 * A safety case metamodel (and accompanying editor)
 * Safety case slicers for propagating change impact
 * A workflow for performing change impact assessment on the system models
-* The complete safety case change impact assessment workflow that determines the potential impact of the given system changes on associated safety case. 
+* A safety case change impact assessment workflow that determines the potential impact of the given system changes on the associated safety case. 
 
-The metamodel and slicers are automatically incorporated into MMINT, and thus do not require further action from the user. However, the workflows must still be incorporated into MMINT, the instructions for which are as follows (assuming familiarity with [Git](https://git-scm.com/)):
-1. Convert MMINT's runtime Eclipse directory into a Git repository.
+The metamodel and slicers are automatically incorporated into MMINT, and therefore do not require further action from the user. However, the workflows must be manually added into MMINT, the instructions for which are as follows:
+1. Convert MMINT's runtime Eclipse directory into a Git repository (using the git init command).
 1. Add https://github.com/nlsfung/MMINT_Examples.git as a remote repository.
-1. Pull the contents of the remote repository and switch to branch assure18.
+1. Pull the contents of the remote repository.
 1. [Start up MMINT](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#starting-up).
 1. Import the MMINTA project.
 1. [Add to the Type MID](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#registering-new-workflows) the workflows (see [Fig. 3.1](#fig-setting-up-mminta)):
@@ -31,7 +31,7 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
 * The system safety case
 * The system megamodel, which comprises:
     * The system models
-    * 2-ary relations between pairs of models expressing the dependencies between them <sup>[A](#usage-note-01)</sup>
+    * N-ary relations between pairs of models (i.e. N=2) detailing the dependencies between them <sup>[A](#usage-note-01)</sup>. (If model element A points to model element B, then it means B depends on A).
 * The modified elements megamodel, which identify the system elements to be modified and is created as follows [using the MID editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-mid-editor):
     1. Create references to the system models to be modified.
     1. Add a unary relation to each model.
@@ -40,7 +40,7 @@ To apply the safety case change impact assessment workflow (SafetyCaseImpact.mid
     1. Create references to the system models to be modified.
     1. Add a unary relation to each model.
     1. Use the [ModelRel editor](https://github.com/nlsfung/MMINT/wiki/02-Using-MMINT#using-the-modelrel-editor) to populate each unary relation with the deleted model elements.
-* The megamodel for the safety case containing:
+* The safety case megamodel which contains:
     * The safety case
     * A reference to each system model
     * A 2-ary relation connecting each system model with the safety case
