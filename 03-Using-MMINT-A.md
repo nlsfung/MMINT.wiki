@@ -1,3 +1,10 @@
+# Contents
+* [Setting Up MMINT-A](#setting-up-mmint-a)
+* [Preparing the Change Impact Assessment](#preparing-the-assessment)
+* [Performing the Change Impact Assessment](#performing-the-assessment)
+* [Analysing the Change Impact Results](#analysing-the-results)
+* [Sample Projects](#sample-projects)
+
 # Setting Up MMINT-A
 As mentioned in the [home page](https://github.com/nlsfung/MMINT/wiki/) 
 MMINT-A provides model management support for system safety assurance including 

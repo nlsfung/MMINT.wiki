@@ -1,3 +1,8 @@
+# Contents
+* [Adding a New Metamodel (and Basic Editor)](#adding-a-new-metamodel-and-basic-editor)
+* [Adding a New Sirius Editor](#adding-a-new-sirius-editor)
+* [Adding a New Operator](#adding-a-new-operator)
+
 # Adding a New Metamodel (and Basic Editor)
 The following instructions describe how new metamodels (and their default editors) in Eclipse can be plugged into MMINT. These metamodels are created using [EMF](https://www.eclipse.org/modeling/emf/) and generally comprise three projects<sup>[A](#usage-note-01)</sup>, e.g.:
 * edu.toronto.cs.se.modelepedia.classdiagram
