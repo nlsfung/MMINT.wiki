@@ -95,7 +95,7 @@ The following instructions describe how these tables can be created:
 **<a name="fig-analysing-the-results">Fig. 3.4</a>** A screenshot showing, from top to bottom, left to right, the overall megamodel for performing safety case change impact assessment, a table summarising the number of different annotations, the annotated safety case, and a table summarising the source of each annotation. 
 
 # Sample Projects
-https://github.com/nlsfung/MMINT_Examples/tree/assure18 contains some sample projects for executing the safety case change impact assessment workflow. These projects, and their main models and megamodels, are as follows:
+https://github.com/nlsfung/MMINT_Examples/ contains some sample projects for executing the safety case change impact assessment workflow. These projects, and their main models and megamodels, are as follows:
 
 * PowerSlidingDoor (PSD), which is for assuring the safety of a sample powered sliding door system in cars.
     * **powerSD.classdiagram** The class diagram for the PSD system
